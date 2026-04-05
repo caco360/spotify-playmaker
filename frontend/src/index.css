@@ -1,4 +1,16 @@
+html {
+  background: linear-gradient(180deg, #f8f0e3 0%, #f5ead6 100%);
+}
+
 body {
   margin: 0;
+  min-height: 100vh;
+  color: #122723;
+  font-family: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
   min-height: 100vh;
 }
